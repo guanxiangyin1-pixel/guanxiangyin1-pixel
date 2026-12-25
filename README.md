@@ -1,10 +1,10 @@
-<body style="font-family:sans-serif;background:#0d1117;color:#fff;padding:30px;text-align:center;line-height:1.7">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=张莹&fontSize=60">
-<p>🌸 台湾人现居香港，常回台湾。做大陆社媒运营和电商，目标挣美金。</p>
-<div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
-<div style="background:linear-gradient(135deg,#f75c7e,#ffa751);padding:24px;border-radius:20px;max-width:260px">🍜<h3>台湾吃喝买清单</h3>小红书19篇抖音10条日更，台南台中吃逛避坑</div>
-<div style="background:linear-gradient(135deg,#667eea,#764ba2);padding:24px;border-radius:20px;max-width:260px">🛍️<h3>台湾好物清单铺</h3>独立站上线，拼多多11件在售</div>
-<div style="background:linear-gradient(135deg,#f093fb,#f5576c);padding:24px;border-radius:20px;max-width:260px">🎮<h3>合成大汤圆</h3>小游戏申请小站中 🌍外贸交易</div></div>
-<h2>🛠️ 技能</h2><p>小红书·抖音·公众号·视频号·AI视频·电商·GitHub·Gemini</p>
-<h2>🎯 2027</h2><p>YouTube挣美金·独立站接单·小游戏上站·外贸扩大</p>
+<body style="font-family:sans-serif;background:#0d1117;color:#fff;padding:30px;text-align:center;line-height:1.8">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&text=Hi,I'm%20Zhang%20Ying&fontSize=40">
+<img src="https://readme-typing-svg.herokuapp.com?color=F75C7E&center=true&lines=Taiwan+Lifestyle;Content+Creator;Foreign+Trade;Earn+USD">
+<p>🌸 Taiwan · Hong Kong | 🍜 Food Travel | 🤖 AI | 🌍 Trade</p>
+<img src="https://github-readme-stats.vercel.app/api?username=guanxiangyin1-pixel&show_icons=true&theme=tokyonight">
+<h2>🚀 Projects</h2><p>🍜 Taiwan Food List · 🛍️ Taiwan Goods Shop · 🎮 Tangyuan Game · 🌍 Foreign Trade</p>
+<h2>🛠️ Skills</h2>
+<img src="https://img.shields.io/badge/Xiaohongshu-FF2442?style=for-the-badge"><img src="https://img.shields.io/badge/Douyin-000?style=for-the-badge"><img src="https://img.shields.io/badge/AI%20Video-7C3AED?style=for-the-badge"><img src="https://img.shields.io/badge/Ecommerce-FF6B35?style=for-the-badge">
+<h2>🎯 2027</h2><p>YouTube Earn USD · Shop Orders · Game Launch · Trade Expand</p>
 <p>✨ 有幸生于华夏，珍惜粮食，感恩祖国 ✨</p></body>
